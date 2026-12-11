@@ -1,0 +1,36 @@
+jikl-hotkeys - freeware license
+
+Copyright (c) 2026 JiKl - Jiří Klatovský. All rights reserved.
+
+This license covers jikl-hotkeys.exe, jh.exe and the files that come with them
+(the "Software"). By using the Software you accept it.
+
+1. Free to use. You may install and use the Software free of charge, on any
+   number of computers, for personal and for commercial work.
+
+2. Sharing. You may pass on the original package (the zip as released by the
+   author), complete, unchanged and free of charge.
+
+3. Not allowed without the author's written permission:
+   - selling or renting the Software, or charging for access to it,
+   - changing it, or distributing changed versions or parts of it,
+   - presenting it as your own work or removing the copyright notices,
+   - decompiling or reverse engineering it, except where the law allows it
+     regardless of this license.
+
+4. Your data is yours. The author has no access to your vault, master password
+   or recovery key and cannot restore them. Backups are your responsibility.
+
+5. At your own risk. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE
+   EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, INCLUDING LOST OR LEAKED DATA, PASSWORDS OR SECRETS, ARISING
+   FROM THE SOFTWARE OR ITS USE.
+
+6. Third-party components keep their own licenses, listed in
+   THIRD-PARTY-NOTICES.txt. Nothing in this license limits the rights they give
+   you.
+
+7. Earlier versions. Versions up to and including 2.1.1 were released under the
+   MIT License; that license continues to apply to them.

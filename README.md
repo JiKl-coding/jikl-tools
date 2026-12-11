@@ -7,13 +7,15 @@ Small tools by JiKl: desktop apps, scripts, mobile apps and whatever else comes 
 
 | Tool | What it is | Platform | Releases |
 | --- | --- | --- | --- |
-| [jikl-hotkeys](#jikl-hotkeys) | Hotkeys that type logins, secrets and snippets into the right window | Windows | [`jikl-hotkeys/…`](https://github.com/JiKl-coding/jikl-tools/releases?q=jikl-hotkeys&expanded=true) |
+| [jikl-hotkeys](#jikl-hotkeys) | Local vault for your secrets: hotkeys for your windows, `jh` for your terminal | Windows | [`jikl-hotkeys/…`](https://github.com/JiKl-coding/jikl-tools/releases?q=jikl-hotkeys&expanded=true) |
 | [git-tools](#git-tools) | Short git aliases for everyday branch work, with safety checks | Windows (Git Bash) | [`git-tools/…`](https://github.com/JiKl-coding/jikl-tools/releases?q=git-tools&expanded=true) |
 
 ### jikl-hotkeys
 
-Press a shortcut such as `Alt+F1` in your VPN client and it types the username, presses Tab, types the password and
-presses Enter. Passwords are encrypted with Windows DPAPI. One `.exe`, no administrator rights.
+A local vault for your logins, secrets and snippets. Press a shortcut such as `Alt+F1` in your VPN client and it types
+the username, presses Tab, types the password and presses Enter. In a terminal, `jh run` starts a program with the
+secrets it needs. Passwords, secrets and notes are encrypted on your PC and unlocked with a master password or
+Windows Hello; there is no server and no account. No administrator rights needed.
 
 1. Download `jikl-hotkeys-<version>-win-x64.zip` from the newest `jikl-hotkeys/v…` release.
 2. Right-click the zip → **Properties** → tick **Unblock** → OK (avoids SmartScreen blocks).
@@ -22,6 +24,15 @@ presses Enter. Passwords are encrypted with Windows DPAPI. One `.exe`, no admini
 
 The app looks for new releases here and offers to update itself; it verifies the `.sha256` checksum before installing.
 The full manual is the `README.md` inside the zip.
+
+Only the command line, without the app: download `jh-<version>-win-x64.zip` from the same release, extract it and run
+`.\jh.exe setup`, then `jh vault init`.
+
+**License:** freeware, see [jikl-hotkeys/LICENSE](jikl-hotkeys/LICENSE). Free for personal and commercial use; you may
+share the original package unchanged and free of charge, but not sell or change it. Versions up to 2.1.1 were released
+under the MIT License. **Use it at your own risk:** it comes as is, without any warranty, and the author is not liable
+for any damage, lost data or leaked secrets. Keep your master password and recovery key safe and make backups: nobody
+can recover the vault for you.
 
 ### git-tools
 
