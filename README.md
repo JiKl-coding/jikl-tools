@@ -34,7 +34,7 @@ agent this prompt (the app has it under settings → command line, and `jh help 
 
 ```text
 Add the jikl-hotkeys skill to this repository. It teaches you to use the secrets in my local vault through jh without reading them.
-1. Download https://raw.githubusercontent.com/JiKl-coding/jikl-tools/refs/tags/jikl-hotkeys/v2.1.2/jikl-hotkeys/skills/jikl-hotkeys/SKILL.md
+1. Download https://raw.githubusercontent.com/JiKl-coding/jikl-tools/refs/tags/jikl-hotkeys/v2.1.3/jikl-hotkeys/skills/jikl-hotkeys/SKILL.md
 2. Save it unchanged as jikl-hotkeys/SKILL.md in the skills folder that you read in this repository (for example .claude/skills/ for Claude Code, .github/skills/ for GitHub Copilot). If the repository already has a skills folder, use that one.
 3. Show me the file and wait for my OK before you commit it.
 ```
