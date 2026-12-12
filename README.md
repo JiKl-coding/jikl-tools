@@ -28,6 +28,19 @@ The full manual is the `README.md` inside the zip.
 Only the command line, without the app: download `jh-<version>-win-x64.zip` from the same release, extract it and run
 `.\jh.exe setup`, then `jh vault init`.
 
+**AI agents:** the skill [jikl-hotkeys](jikl-hotkeys/skills/jikl-hotkeys/SKILL.md) teaches an agent (Claude Code, GitHub
+Copilot, Codex, Cursor…) to use your secrets through `jh` without reading them. To add it to your repository, give the
+agent this prompt (the app has it under settings → command line, and `jh help skill` prints it):
+
+```text
+Add the jikl-hotkeys skill to this repository. It teaches you to use the secrets in my local vault through jh without reading them.
+1. Download https://raw.githubusercontent.com/JiKl-coding/jikl-tools/refs/tags/jikl-hotkeys/v2.1.2/jikl-hotkeys/skills/jikl-hotkeys/SKILL.md
+2. Save it unchanged as jikl-hotkeys/SKILL.md in the skills folder that you read in this repository (for example .claude/skills/ for Claude Code, .github/skills/ for GitHub Copilot). If the repository already has a skills folder, use that one.
+3. Show me the file and wait for my OK before you commit it.
+```
+
+The link points to one released version, so the text cannot change under you. Read the file before you commit it.
+
 **License:** freeware, see [jikl-hotkeys/LICENSE](jikl-hotkeys/LICENSE). Free for personal and commercial use; you may
 share the original package unchanged and free of charge, but not sell or change it. Versions up to 2.1.1 were released
 under the MIT License. **Use it at your own risk:** it comes as is, without any warranty, and the author is not liable
