@@ -37,7 +37,8 @@ Add the jikl-hotkeys skill to this repository. It teaches you to use the secrets
 1. Check that `jh --version` works. If not, try "%LOCALAPPDATA%\jikl-tools\jikl-hotkeys\jh.exe" (a terminal opened before the installation does not know jh yet).
 2. If jh is not installed, stop and ask me to install it from https://github.com/JiKl-coding/jikl-tools#jikl-hotkeys. Do not install it yourself.
 3. Run `jh cli setup-skill --dir <skills folder> --yes` with the skills folder that you read in this repository (for example .claude/skills for Claude Code, .github/skills for GitHub Copilot). If the repository already has a skills folder, use that one.
-4. Show me the saved file and wait for my OK before you commit it.
+4. Read the saved file now: a running conversation may not load a new skill by itself.
+5. Show me what changed (git diff, or the whole file when it is new) and wait for my OK before you commit it. If jh said there is nothing to do, tell me so and stop.
 ```
 
 The skill is part of `jh`, so it always matches your version and nothing is downloaded. The copy here is for reading.
