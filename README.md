@@ -34,12 +34,13 @@ agent this prompt (the app has it under settings → command line, and `jh help 
 
 ```text
 Add the jikl-hotkeys skill to this repository. It teaches you to use the secrets in my local vault through jh without reading them.
-1. Download https://raw.githubusercontent.com/JiKl-coding/jikl-tools/refs/tags/jikl-hotkeys/v2.1.3/jikl-hotkeys/skills/jikl-hotkeys/SKILL.md
-2. Save it unchanged as jikl-hotkeys/SKILL.md in the skills folder that you read in this repository (for example .claude/skills/ for Claude Code, .github/skills/ for GitHub Copilot). If the repository already has a skills folder, use that one.
-3. Show me the file and wait for my OK before you commit it.
+1. Check that `jh --version` works. If not, try "%LOCALAPPDATA%\jikl-tools\jikl-hotkeys\jh.exe" (a terminal opened before the installation does not know jh yet).
+2. If jh is not installed, stop and ask me to install it from https://github.com/JiKl-coding/jikl-tools#jikl-hotkeys. Do not install it yourself.
+3. Run `jh cli setup-skill --dir <skills folder> --yes` with the skills folder that you read in this repository (for example .claude/skills for Claude Code, .github/skills for GitHub Copilot). If the repository already has a skills folder, use that one.
+4. Show me the saved file and wait for my OK before you commit it.
 ```
 
-The link points to one released version, so the text cannot change under you. Read the file before you commit it.
+The skill is part of `jh`, so it always matches your version and nothing is downloaded. The copy here is for reading.
 
 **License:** freeware, see [jikl-hotkeys/LICENSE](jikl-hotkeys/LICENSE). Free for personal and commercial use; you may
 share the original package unchanged and free of charge, but not sell or change it. Versions up to 2.1.1 were released
